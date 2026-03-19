@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash \"C:/Users/19757/.claude/plugins/cache/omc/oh-my-claudecode/4.8.2/scripts/setup-progress.sh\" resume)",
+      "Bash(bash \"C:/Users/19757/.claude/plugins/cache/omc/oh-my-claudecode/4.8.2/scripts/setup-claude-md.sh\" global)",
+      "Bash(bash \"C:/Users/19757/.claude/plugins/cache/omc/oh-my-claudecode/4.8.2/scripts/setup-progress.sh\" save 2 global)",
+      "Bash(node:*)",
+      "Bash(xargs -I {} bash \"C:/Users/19757/.claude/plugins/cache/omc/oh-my-claudecode/4.8.2/scripts/setup-progress.sh\" save 4 {})",
+      "Bash(SETTINGS_FILE=\"$HOME/.claude/settings.json\")",
+      "Bash(__NEW_LINE_d9defc76be06a3b0__ if:*)",
+      "Bash(then)",
+      "Bash(else)",
+      "Bash(exit 1)",
+      "Bash(xargs -I {} bash \"C:/Users/19757/.claude/plugins/cache/omc/oh-my-claudecode/4.8.2/scripts/setup-progress.sh\" save 6 {})",
+      "Bash(if ls:*)",
+      "Bash(fi)",
+      "mcp__plugin_oh-my-claudecode_t__state_write",
+      "mcp__plugin_oh-my-claudecode_t__state_clear",
+      "WebFetch(domain:vitepress.dev)",
+      "WebFetch(domain:www.npmjs.com)",
+      "Bash(curl -s \"https://registry.npmjs.org/vitepress/latest\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/vuejs/vitepress/main/README.md\")",
+      "Bash(curl -s \"https://api.github.com/repos/vuejs/vitepress/releases/latest\")",
+      "Bash(cd:*)",
+      "Bash(npm install:*)",
+      "Bash(npx vitepress:*)"
+    ]
+  }
+}

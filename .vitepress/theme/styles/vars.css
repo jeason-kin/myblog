@@ -1,0 +1,27 @@
+:root {
+  /* 三色主题：青 + 红 + 黄 */
+  --neon-cyan: #00d4c8;
+  --neon-red: #e74c5a;
+  --neon-yellow: #f0c040;
+  --neon-magenta: #e74c5a;
+  --neon-purple: #f0c040;
+
+  /* 提亮的背景 */
+  --bg-primary: #1a1f2e;
+  --bg-secondary: #242a3d;
+  --bg-card: #2a3148;
+  --text-primary: #eaedf3;
+  --text-secondary: #9ca3b8;
+
+  /* 辉光效果 */
+  --glow-cyan: 0 0 8px #00d4c880, 0 0 16px #00d4c840;
+  --glow-red: 0 0 8px #e74c5a80, 0 0 16px #e74c5a40;
+  --glow-yellow: 0 0 8px #f0c04080, 0 0 16px #f0c04040;
+  --glow-magenta: 0 0 8px #e74c5a80, 0 0 16px #e74c5a40;
+  --glow-purple: 0 0 8px #f0c04080, 0 0 16px #f0c04040;
+
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --radius: 8px;
+  --transition: 0.3s ease;
+}
